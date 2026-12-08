@@ -4,5 +4,6 @@
 			"Pikne"
 		]
 	},
-	"chart-desc": "Lisab parserifunktsiooni <code><nowiki>{{#chart:}}</nowiki></code> diagrammide kuvamiseks."
+	"chart-desc": "Lisab parserifunktsiooni <code><nowiki>{{#chart:}}</nowiki></code> diagrammide kuvamiseks.",
+	"chart-error-chart-definition-not-found": "Diagrammi määratluslehekülge ei leitud."
 }

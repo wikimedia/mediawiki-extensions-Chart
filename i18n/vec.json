@@ -1,0 +1,18 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"chart-desc": "Xonta ła funsion del parser <code><nowiki>{{#chart:}}</nowiki></code> par mostrar gràfeghi",
+	"chart-error-chart-definition-not-found": "Pàjina de definision del gràfego mìa trovada.",
+	"chart-error-data-source-page-not-found": "Pàjina de ła fonte de dati tabełari del gràfego mìa trovada.",
+	"chart-error-default-source-not-specified": "Ła pàjina de definision del gràfego no ła spèsefega na fonte de dati predefinìa.",
+	"chart-error-incompatible-chart-definition": "Ła pàjina de definision no ła xe conpatìbiłe coi gràfeghi.",
+	"chart-error-incompatible-data-source": "Ła pàjina de ła fonte de dati tabełari no ła xe conpatìbiłe coi gràfeghi.",
+	"chart-error-invalid-height": "L'altesa ła ga da èsar un nùmaro intiero major o ugułałe a 100.",
+	"chart-error-invalid-width": "Ła larghesa ła ga da èsar un nùmaro intiero major o ugułałe a 100.",
+	"chart-error-shell-disabled": "No se pol mostrar i gràfeghi parché l'ezecusion de ła shell ła xe dixativada.",
+	"chart-error-rendering-error": "Ghe xe stà un eror inte ła vizuałizasion del gràfego.",
+	"chart-error-unexpected": "Ghe xe stà un eror mìa previsto inte ła vizuałizasion del gràfego."
+}
