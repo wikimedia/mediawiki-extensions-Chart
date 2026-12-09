@@ -76,6 +76,8 @@
 	"chart-wizard-form-publish-label": "3. Опублікуйте діаграму",
 	"chart-wizard-form-publish-description": "Підтвердьте дані вашої діаграми та опублікуйте її.",
 	"chart-wizard-form-license-label": "Ліцензія",
+	"chart-wizard-form-summary-label": "Опис редагування",
+	"chart-wizard-form-summary-description": "Опишіть Ваші зміни",
 	"chart-wizard-preview-placeholder-title": "Виберіть набір даних",
 	"chart-wizard-preview-placeholder-description": "Ваші дані з'являться тут для попереднього перегляду перед створенням діаграми",
 	"chart-wizard-preview-error": "Під час попереднього перегляду сталася помилка.",
