@@ -1,0 +1,39 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"chart-desc": "Xonta ła funsion del parser <code><nowiki>{{#chart:}}</nowiki></code> par mostrar gràfeghi",
+	"chart-error-chart-definition-not-found": "Pàjina de definision del gràfego mìa trovada.",
+	"chart-error-chart-definition-invalid": "Ła pàjina de definision del gràfego no ła xe vàłida.",
+	"chart-error-data-source-invalid": "Fonte de dati tabełari fornìa mìa vàłida.",
+	"chart-error-data-source-page-not-found": "Pàjina de ła fonte de dati tabełari del gràfego mìa trovada.",
+	"chart-error-default-source-not-specified": "Ła pàjina de definision del gràfego no ła spèsefega na fonte de dati predefinìa.",
+	"chart-error-incompatible-chart-definition": "Ła pàjina de definision no ła xe conpatìbiłe coi gràfeghi.",
+	"chart-error-incompatible-data-source": "Ła pàjina de ła fonte de dati tabełari no ła xe conpatìbiłe coi gràfeghi.",
+	"chart-error-invalid-data-source": "Ła pàjina de ła fonte de dati tabełari no ła xe vàłida.",
+	"chart-error-invalid-height": "L'altesa ła ga da èsar un nùmaro intiero major o ugułałe a 100.",
+	"chart-error-invalid-width": "Ła larghesa ła ga da èsar un nùmaro intiero major o ugułałe a 100.",
+	"chart-error-shell-disabled": "No se pol mostrar i gràfeghi parché l'ezecusion de ła shell ła xe dixativada.",
+	"chart-error-rendering-error": "Ghe xe stà un eror inte ła vizuałizasion del gràfego.",
+	"chart-error-unexpected": "Ghe xe stà un eror mìa previsto inte ła vizuałizasion del gràfego.",
+	"chart-error-category": "Pàjine che dòpara l'estension Chart co erori de vizuałizasion",
+	"chart-error-category-desc": "Ła pàjina ła contien un gràfego co erori de vizuałizasion.",
+	"chart-render-category": "Pàjine che dòpara l'estension Chart",
+	"chart-render-category-desc": "Ła pàjina ła dòpara ła funsion del parser <code><nowiki>{{#chart}}</nowiki></code>.",
+	"chart-visualeditor-mwchartdialog-title": "Gràfego",
+	"chart-visualeditor-mwchartdialog-chart-label": "Pàjina de definision del gràfego",
+	"chart-visualeditor-mwchartdialog-data-label": "Fonte de dati tabełari del gràfego",
+	"chartjson-error-version": "$1 el ga da èsar un nùmaro intiero fra $2 e $3 conprexi.",
+	"chartjson-error-enum": "$1 el ga da èsar uno dei vałori de seguito: $2",
+	"chart-error-source-not-found": "Pàjina de ła fonte de dati tabełari mìa trovada.",
+	"chart-error-invalid-source-type": "Ła pàjina de ła fonte de dati tabełari ła xe de un tipo mìa vàłido.",
+	"chart-error-invalid-source-content": "I contegnui de ła pàjina de ła fonte de dati tabełari no i xe vàłidi.",
+	"chart-error-transforms-disabled": "Łe trasformasion dei dati tabełari łe xe dixativae.",
+	"chart-error-request-too-large": "El gràfego e i dati tabełari i supera ła dimension màsima consentìa de $1 byte. Par piaser dòpara un insieme de dati pì picenin o considera łe [https://www.mediawiki.org/wiki/Extension:Chart/Transforms opsion de trasformasion dei dati] par filtrar o agregar i to dati.",
+	"apihelp-chartinfo-summary": "Recùpera el contejo atuałe de cuante pàjine distinte łe dòpara Chart. Pì uxi del steso gràfego inte ła stesa pàjina i vien considerà un uxo soło.",
+	"apihelp-chartinfo-param-global": "Inposta a true par conprèndar tute łe wiki cołegae invese de soło ła wiki łocałe.",
+	"apihelp-chartinfo-example-1": "Recùpera el nùmaro de gràfeghi de ła wiki łocałe.",
+	"apihelp-chartinfo-example-2": "Recùpera el nùmaro de gràfeghi de tute łe wiki."
+}
