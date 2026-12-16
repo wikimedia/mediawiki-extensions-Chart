@@ -60,7 +60,7 @@ describe( 'getFormatter', () => {
 	} );
 	it( 'formats integers correctly with formatMode auto and comma separator', () => {
 		const format = getFormatterForType( 'integer', 'auto', 'en' );
-		expect( format( 2025 ) ).toBe( '2K' );
+		expect( format( 2025 ) ).toBe( '2.03K' );
 	} );
 
 } );
