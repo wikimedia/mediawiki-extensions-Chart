@@ -5,7 +5,8 @@
 			"Brooke Vibber",
 			"Katie Filbert",
 			"McDutchie",
-			"Roan Kattouw"
+			"Roan Kattouw",
+			"Srf123"
 		]
 	},
 	"chart-desc": "{{desc|name=Chart|url=https://www.mediawiki.org/wiki/Extension:Chart}}",
@@ -59,7 +60,7 @@
 	"chart-wizard-form-type-area-description": "Description for the area chart type option in the chart wizard form",
 	"chart-wizard-form-type-pie": "Label for the pie chart type option in the chart wizard form",
 	"chart-wizard-form-type-pie-description": "Description for the pie chart type option in the chart wizard form",
-	"chart-wizard-form-categories": "Label for the categories field in the chart wizard form",
+	"chart-wizard-form-categories": "Label for the categories field in the chart wizard form\n\n{{Identical|Category}}",
 	"chart-wizard-form-categories-placeholder": "Placeholder for the categories field in the chart wizard form",
 	"chart-wizard-form-categories-no-results": "Message displayed in the category search field in the chart wizard form when no results are found",
 	"chart-wizard-form-language-label": "Label for the language field in the chart wizard form",
