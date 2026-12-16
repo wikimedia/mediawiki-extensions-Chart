@@ -1,10 +1,14 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"chart-error-category-desc": "ورقے وچ پیش کرݨ غلطیاں آلا چارٹ ہے۔",
+	"chart-render-category-desc": "ورقہ <code><nowiki>{{#chart}}</nowiki></code> پارسر فنکشن ورتیندے۔",
 	"chart-render-tooltip-nodata": "کوئی ڈیٹا کائنی",
+	"chart-wizard-create-name-help": "چارٹس واسطے ناں جاہ تے ورقہ لاحقہ خودکار طور تے شامل تھی ویندے۔",
 	"chart-wizard-form-categories": "ونکیاں",
 	"chart-wizard-form-license-label": "لائسنس"
 }
