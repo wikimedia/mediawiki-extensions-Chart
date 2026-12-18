@@ -34,7 +34,7 @@
 	"chart-error-invalid-source-content": "A táblázatos adatforrás lapjának tartalma érvénytelen.",
 	"chart-error-transforms-disabled": "A táblázatos adatok átalakítása le van tiltva.",
 	"chart-error-request-too-large": "A diagram és a táblázatos adatok mérete meghaladja a megengedett legnagyobb, $1 bájtos méretet. Használj kisebb adatkészletet, vagy az adatok szűréséhez, illetve összesítéséhez fontold meg az [https://www.mediawiki.org/wiki/Extension:Chart/Transforms adatátalakítási lehetőségek] használatát.",
-	"chart-error-switchable-string": "A(z) „$1” paraméternek karakterláncnak vagy olyan objektumnak kell lennie, amely érvényes nyelvkódokat legfeljebb $2 {{PLURAL:$2|karakterből|karakterből}} álló, egysoros karakterláncokhoz rendel, tabulátorok és záró szóközök nélkül, például: <kbd>{ \"en\":\"Angol nyelvű karakterlánc\", ... }</kbd>",
+	"chart-error-switchable-string": "A(z) „$1” paraméternek karakterláncnak vagy olyan objektumnak kell lennie, amely érvényes nyelvkódokhoz legfeljebb $2 {{PLURAL:$2|karakterből}} álló, egysoros karakterláncokat rendel, tabulátorok és sorvégi szóközök nélkül. Például: <kbd>{ \"en\":\"String in English\", ... }</kbd>",
 	"apihelp-chartinfo-summary": "A Diagram lapjainak egyedi használatainak aktuális számának lekérése. Ugyanazon diagram ugyanazon a lapon történő többszöri használata egyetlen használatnak számít.",
 	"apihelp-chartinfo-param-global": "Állítsd igazra, ha csak a helyi wiki helyett az összes kapcsolódó wikit szeretnéd figyelembe venni.",
 	"apihelp-chartinfo-example-1": "A helyi wikin használt diagramok számának lekérése.",

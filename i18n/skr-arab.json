@@ -1,9 +1,43 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"chart-desc": "چارٹ ݙکھاوݨ کیتے <code><nowiki>{{#chart:}}</nowiki></code> پارسر فنکشن شامل کریندے",
+	"chart-error-chart-definition-not-found": "چارٹ تعریف ورقہ کائنی لبھیا۔",
+	"chart-error-chart-definition-invalid": "چارٹ تعریف ورقہ غلط ہے۔",
+	"chart-error-data-source-invalid": "غلط جدول ڈیٹا ذریعہ ݙتا ڳیا۔",
+	"chart-error-data-source-page-not-found": "چارٹ جدول ڈیٹا ذریعہ ورقہ کائنی لبھیا۔",
+	"chart-error-default-source-not-specified": "چارٹ تعریف ورقہ ڈیفالٹ ڈیٹا ذریعہ متعین کائنی کریندا۔",
+	"chart-error-incompatible-chart-definition": "تعریف ورقہ چارٹاں نال مطابقت کائنی رکھدا۔",
+	"chart-error-incompatible-data-source": "جدول ڈیٹا ذریعہ ورقہ چارٹاں نال مطابقت کائنی رکھدا۔",
+	"chart-error-invalid-data-source": "جدول ڈیٹا ذریعہ ورقہ غلط ہے۔",
+	"chart-error-invalid-height": "اونچائی 100 دے برابر یا زیادہ صحیح عدد ہووݨی چاہیدی ہے۔",
+	"chart-error-invalid-width": "چوڑائی 100 دے برابر یا زیادہ صحیح عدد ہووݨی چاہیدی ہے۔",
+	"chart-error-shell-disabled": "چارٹ پیش کائنی تھی سڳدے کیونکہ شیل عمل بند ہے۔",
+	"chart-error-rendering-error": "چارٹ پیش کرݨ وچ غلطی تھئی۔",
+	"chart-error-unexpected": "چارٹ پیش کرݨ ویلے غیر متوقع غلطی تھئی۔",
+	"chart-error-category": "پیش غلطیاں نال چارٹ ایکسٹینشن ورتݨ آلے ورقے",
+	"chart-error-category-desc": "ورقے وچ پیش کرݨ غلطیاں آلا چارٹ ہے۔",
+	"chart-render-category": "چارٹ ایکسٹینشن ورتݨ آلے ورقے",
+	"chart-render-category-desc": "ورقہ <code><nowiki>{{#chart}}</nowiki></code> پارسر فنکشن ورتیندے۔",
 	"chart-render-tooltip-nodata": "کوئی ڈیٹا کائنی",
-	"chart-visualedit-tab-label": "دیدآلی تبدیلی"
+	"chart-visualeditor-mwchartdialog-title": "چارٹ",
+	"chart-visualeditor-mwchartdialog-chart-label": "چارٹ تعریف ورقہ",
+	"chart-visualeditor-mwchartdialog-data-label": "چارٹ جدول ڈیٹا ذریعہ",
+	"chart-visualedit-tab-label": "دیدآلی تبدیلی",
+	"chartjson-error-version": "$1 $2 تے $3 دے درمیان صحیح عدد ہووݨا چاہیدا ہے، شامل۔",
+	"chartjson-error-enum": "$1 اڳلیاں قدراں وچوں ہک ہووݨی چاہیدی ہے: $2",
+	"chart-error-source-not-found": "جدول ڈیٹا ذریعہ ورقہ کائنی لبھیا۔",
+	"chart-error-invalid-source-type": "جدول ڈیٹا ذریعہ ورقہ غلط قسم دا ہے۔",
+	"chart-error-invalid-source-content": "جدول ڈیٹا ذریعہ ورقے دا مواد غلط ہے۔",
+	"chart-error-transforms-disabled": "جدول ڈیٹا تبدیلیاں بند ہن۔",
+	"chart-error-request-too-large": "چارٹ تے جدول ڈیٹا $1 بائٹ دی ودھ توں ودھ منظور سائز توں ودھ ہن۔ مہربانی کر تے چھوٹا ڈیٹا سیٹ ورتو یا اپݨے ڈیٹا کوں فلٹر یا جمع کرݨ کیتے [https://www.mediawiki.org/wiki/Extension:Chart/Transforms ڈیٹا تبدیلی اختیاراں] تے غور کرو۔",
+	"chart-error-switchable-string": "پیرامیٹر \"$1\" سٹرنگ یا ایسی چیز ہووݨی چاہیدی ہے جیڑھی درست زبان کوڈاں کوں ہک لکیر سٹرنگاں نال جوڑے جیڑھیاں $2 {{PLURAL:$2|حرف|حرف}} توں لمبیاں نہ ہوون، ٹیب یا پچھلے خالی تھاں ٻاجھ، مثلاً <kbd>{ \"en\":\"String in English\", ... }</kbd>",
+	"apihelp-chartinfo-summary": "ایں ویلے ڳݨتری گھنو جو چارٹ ورقے دے کتنے منفرد ورتݨ ہن۔ ہک ورقے تے ہک چارٹ دے کئی ورتݨ ہک ورتݨ ڳݨے ویندن۔",
+	"apihelp-chartinfo-param-global": "صرف مقامی وکی دی جاہ سارے جڑے وکی شامل کرݨ کیتے true مقرر کرو۔",
+	"apihelp-chartinfo-example-1": "مقامی وکی دے چارٹاں دی ڳݨتری گھنو۔",
+	"apihelp-chartinfo-example-2": "سارے وکیاں دے چارٹاں دی ڳݨتری گھنو۔"
 }
