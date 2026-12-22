@@ -1,7 +1,19 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
-	}
+	},
+	"chart-desc": "چارٹ ݙکھاوݨ کیتے <code><nowiki>{{#chart:}}</nowiki></code> پارسر فنکشن شامل کریندے",
+	"chart-error-chart-definition-not-found": "چارٹ تعریف ورقہ کائنی لبھیا۔",
+	"chart-error-data-source-page-not-found": "چارٹ جدول ڈیٹا ذریعہ ورقہ کائنی لبھیا۔",
+	"chart-error-default-source-not-specified": "چارٹ تعریف ورقہ ڈیفالٹ ڈیٹا ذریعہ متعین کائنی کریندا۔",
+	"chart-error-incompatible-chart-definition": "تعریف ورقہ چارٹاں نال مطابقت کائنی رکھدا۔",
+	"chart-error-incompatible-data-source": "جدول ڈیٹا ذریعہ ورقہ چارٹاں نال مطابقت کائنی رکھدا۔",
+	"chart-error-invalid-height": "اونچائی 100 دے برابر یا زیادہ صحیح عدد ہووݨی چاہیدی ہے۔",
+	"chart-error-invalid-width": "چوڑائی 100 دے برابر یا زیادہ صحیح عدد ہووݨی چاہیدی ہے۔",
+	"chart-error-shell-disabled": "چارٹ پیش کائنی تھی سڳدے کیونکہ شیل عمل بند ہے۔",
+	"chart-error-rendering-error": "چارٹ پیش کرݨ وچ غلطی تھئی۔",
+	"chart-error-unexpected": "چارٹ پیش کرݨ ویلے غیر متوقع غلطی تھئی۔"
 }
