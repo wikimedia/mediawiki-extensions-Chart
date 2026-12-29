@@ -57,18 +57,19 @@ class ApiChartInfo extends ApiBase {
 	}
 
 	private function pagesWithCharts( bool $global ): int {
+		$callback = function () use ( $global ) {
+			return $this->globalJsonLinks
+				->countLinksMatchingSuffix( '.chart', $global );
+		};
+
+		$builder = $this->cache->buildGetWithSetCallback()
+			->keepForAnHour()
+			->callback( $callback );
 		if ( $global ) {
-			$key = $this->cache->makeGlobalKey( 'chartinfo', 'global' );
+			$builder->globalKey( 'chartinfo', 'global' );
 		} else {
-			$key = $this->cache->makeKey( 'chartinfo', 'local' );
+			$builder->key( 'chartinfo', 'local' );
 		}
-		return $this->cache->getWithSetCallback(
-			$key,
-			WANObjectCache::TTL_HOUR,
-			function ( $oldValue, &$ttl, &$setOpts ) use ( $global ) {
-				return $this->globalJsonLinks
-					->countLinksMatchingSuffix( '.chart', $global );
-			}
-		);
+		return $builder->fetch();
 	}
 }
